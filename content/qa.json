@@ -1,0 +1,184 @@
+{
+  "unsupportedMessage": "I can’t answer that in this demo. Try one of these.",
+  "primarySuggestions": [
+    "What is AI?",
+    "Will it take jobs?",
+    "How does a chatbot work?"
+  ],
+  "answers": [
+    {
+      "id": "what-is-ai",
+      "question": "What is AI?",
+      "keywords": ["what is ai", "define ai", "explain ai", "meaning of ai", "artificial intelligence"],
+      "answer": "Artificial intelligence (AI) means building computer systems that learn from many examples to do tasks that usually need human judgement—like drafting text, spotting patterns in data, or recognising images and speech. Inside AI sits machine learning, inside that is deep learning, and generative AI sits at the centre to create new text, images, audio and video.",
+      "tokens": ["What", " is", " AI", "?"],
+      "nextWordPreview": {
+        "prompt": "Artificial intelligence means",
+        "candidates": [
+          { "word": "building", "probability": 52 },
+          { "word": "teaching", "probability": 31 },
+          { "word": "software", "probability": 17 }
+        ]
+      },
+      "sources": [
+        { "label": "How it works — AI layers", "href": "/how-it-works", "external": false },
+        { "label": "Story of AI — 1956 Dartmouth workshop", "href": "/story", "external": false }
+      ],
+      "related": [
+        "How does a chatbot work?",
+        "Will it take jobs?",
+        "Can AI make mistakes?"
+      ]
+    },
+    {
+      "id": "will-it-take-jobs",
+      "question": "Will it take jobs?",
+      "keywords": ["job", "jobs", "work", "replace", "career", "automate", "employment"],
+      "answer": "Cheaper, smaller AI models make more repeatable tasks practical to automate, which changes how some work is done. Many organisations already experiment with AI—88% of surveyed organisations use it—yet full-scale use of AI agents was still in single digits in 2025. That is why the key lesson today is that using AI is not the same as getting value from it, and keeping human review for important decisions remains essential.",
+      "tokens": ["Will", " it", " take", " jobs", "?"],
+      "nextWordPreview": {
+        "prompt": "Cheaper, smaller models make",
+        "candidates": [
+          { "word": "more tasks", "probability": 59 },
+          { "word": "daily work", "probability": 26 },
+          { "word": "some jobs", "probability": 15 }
+        ]
+      },
+      "sources": [
+        {
+          "label": "Latest AI trends, December 2026",
+          "href": "https://blog.mean.ceo/latest-ai-trends-december-2026/",
+          "external": true
+        },
+        {
+          "label": "Stanford AI Index 2026 summary (88% adoption)",
+          "href": "https://lexica.net/stanford-hais-ai-index-report-2026/",
+          "external": true
+        },
+        {
+          "label": "AI Index analysis (agents in single digits)",
+          "href": "https://pwalimbe.substack.com/p/what-the-stanford-2026-ai-index-actually",
+          "external": true
+        }
+      ],
+      "related": [
+        "Who makes money from AI?",
+        "Can AI make mistakes?",
+        "What is happening now?"
+      ]
+    },
+    {
+      "id": "how-does-chatbot-work",
+      "question": "How does a chatbot work?",
+      "keywords": ["chatbot", "how does", "work", "token", "tokens", "predict", "transformer"],
+      "answer": "A chatbot reads your sentence by breaking it into small pieces called tokens—whole short words, parts of longer words and punctuation. While writing the answer, a Transformer-based language model repeatedly picks a likely next piece based on patterns it learned during training. Because it predicts likely text rather than checking a fact sheet, it can produce a confident but wrong answer.",
+      "tokens": ["How", " does", " a", " chat", "bot", " work", "?"],
+      "nextWordPreview": {
+        "prompt": "A chatbot breaks text into",
+        "candidates": [
+          { "word": "small pieces", "probability": 63 },
+          { "word": "tokens", "probability": 27 },
+          { "word": "words", "probability": 10 }
+        ]
+      },
+      "sources": [
+        { "label": "How it works — 5 steps & live demos", "href": "/how-it-works", "external": false },
+        { "label": "Story of AI — 2017 Transformer & 2022 ChatGPT", "href": "/story", "external": false }
+      ],
+      "related": [
+        "Can AI make mistakes?",
+        "What is AI?",
+        "What is happening now?"
+      ]
+    },
+    {
+      "id": "can-ai-make-mistakes",
+      "question": "Can AI make mistakes?",
+      "keywords": ["mistake", "wrong", "hallucination", "safe", "risk", "trust", "deepfake", "bias"],
+      "answer": "Yes. AI can give a confident but wrong answer, repeat bias from its training data, expose private details if you share them carelessly, or make it harder to tell real content from deepfakes. Documented AI incidents rose from 233 to 362 in a year according to the AI Index, so verifying important facts and keeping a human in charge of big decisions always matters.",
+      "tokens": ["Can", " AI", " make", " mis", "takes", "?"],
+      "nextWordPreview": {
+        "prompt": "AI can sound confident and",
+        "candidates": [
+          { "word": "still be wrong", "probability": 68 },
+          { "word": "miss a detail", "probability": 22 },
+          { "word": "skip checking", "probability": 10 }
+        ]
+      },
+      "sources": [
+        { "label": "Responsible AI — risks & 5 safety tips", "href": "/responsible", "external": false },
+        {
+          "label": "AI Index analysis (233 to 362 incidents)",
+          "href": "https://pwalimbe.substack.com/p/what-the-stanford-2026-ai-index-actually",
+          "external": true
+        }
+      ],
+      "related": [
+        "What is AI?",
+        "Will it take jobs?",
+        "How does a chatbot work?"
+      ]
+    },
+    {
+      "id": "who-makes-money",
+      "question": "Who makes money from AI?",
+      "keywords": ["business", "money", "pay", "build", "layer", "chips", "cloud", "nvidia", "investment"],
+      "answer": "The AI industry works in five layers: Chips (hardware like NVIDIA and AMD), Cloud (rented computing power like AWS, Azure and Google Cloud), Models (the AI “brain” from OpenAI, Anthropic or Google), Applications (chat, coding and design tools) and Services (consulting and integration). Global corporate AI investment reached $581.7 billion in 2025, up about 130% from 2024.",
+      "tokens": ["Who", " makes", " money", " from", " AI", "?"],
+      "nextWordPreview": {
+        "prompt": "The AI industry has five",
+        "candidates": [
+          { "word": "layers", "probability": 71 },
+          { "word": "parts", "probability": 19 },
+          { "word": "steps", "probability": 10 }
+        ]
+      },
+      "sources": [
+        { "label": "Business of AI — five layers", "href": "/business", "external": false },
+        {
+          "label": "Stanford AI Index 2026 digest ($581.7B)",
+          "href": "https://www.digitalapplied.com/blog/stanford-ai-index-2026-numbers-that-matter-digest",
+          "external": true
+        }
+      ],
+      "related": [
+        "What is happening now?",
+        "Will it take jobs?",
+        "Can AI make mistakes?"
+      ]
+    },
+    {
+      "id": "what-is-happening-now",
+      "question": "What is happening now?",
+      "keywords": ["trend", "trends", "now", "2026", "latest", "agent", "agents", "open-weight", "multimodal"],
+      "answer": "As of December 2026, five trends stand out: AI agents that complete multi-step tasks, frequent new models (such as GPT-6.3 Astra and Claude Opus 5.6 and Sonnet 5.6), cheaper and smaller models that automate more tasks, open-weight models businesses can run themselves, and voice and multimodal AI handling text, images, sound and video in one system.",
+      "tokens": ["What", " is", " happen", "ing", " now", "?"],
+      "nextWordPreview": {
+        "prompt": "Recent releases include",
+        "candidates": [
+          { "word": "new models", "probability": 55 },
+          { "word": "smaller models", "probability": 29 },
+          { "word": "AI agents", "probability": 16 }
+        ]
+      },
+      "sources": [
+        { "label": "Trends — last updated 28 December 2026", "href": "/trends", "external": false },
+        {
+          "label": "AI 2026 year in review (GPT-6.3 Astra)",
+          "href": "https://www.devjpt.com/en/blog/ai-2026-year-in-review/",
+          "external": true
+        },
+        {
+          "label": "AI news, December 2026 (Claude 5.6)",
+          "href": "https://arrow-ai.us/blog/ai-news-december-2026/",
+          "external": true
+        }
+      ],
+      "related": [
+        "Who makes money from AI?",
+        "How does a chatbot work?",
+        "Can AI make mistakes?"
+      ]
+    }
+  ]
+}

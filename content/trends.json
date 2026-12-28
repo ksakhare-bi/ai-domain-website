@@ -1,0 +1,66 @@
+{
+  "lastUpdated": "28 December 2026",
+  "asOf": "December 2026",
+  "note": "This page goes out of date fastest. Model names and trends can change within weeks.",
+  "items": [
+    {
+      "id": "agents",
+      "title": "Agents",
+      "summary": "AI that completes tasks, not only chats.",
+      "term": "Agent",
+      "termExplanation": "Instead of stopping after one reply, an agent works through several steps to finish a task.",
+      "sources": []
+    },
+    {
+      "id": "frequent-new-models",
+      "title": "Frequent new models",
+      "summary": "Recent releases include GPT-6.3 Astra and Claude Opus 5.6 and Sonnet 5.6.",
+      "term": "Model",
+      "termExplanation": "The trained AI “brain” that takes your input and generates a reply or result.",
+      "sources": [
+        {
+          "label": "GPT-6.3 Astra (AI 2026 year in review)",
+          "url": "https://www.devjpt.com/en/blog/ai-2026-year-in-review/"
+        },
+        {
+          "label": "Claude Opus 5.6 and Sonnet 5.6 (AI news, December 2026)",
+          "url": "https://arrow-ai.us/blog/ai-news-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "cheaper-smaller-models",
+      "title": "Cheaper, smaller models",
+      "summary": "Lower cost makes more tasks practical to automate.",
+      "term": "Automate",
+      "termExplanation": "Letting software handle repeatable steps with less manual work.",
+      "sources": [
+        {
+          "label": "Latest AI trends, December 2026",
+          "url": "https://blog.mean.ceo/latest-ai-trends-december-2026/"
+        }
+      ]
+    },
+    {
+      "id": "open-weight-models",
+      "title": "Open-weight models",
+      "summary": "Businesses can download and run some models themselves.",
+      "term": "Open-weight model",
+      "termExplanation": "A model whose trained settings are made available so an organisation can download and run it on its own computers instead of renting it only through a provider.",
+      "sources": [
+        {
+          "label": "Top AI news 2026",
+          "url": "https://mediaheavy.com/top-ai-news-2026.php"
+        }
+      ]
+    },
+    {
+      "id": "voice-multimodal",
+      "title": "Voice and multimodal AI",
+      "summary": "One system works with text, images, sound and video.",
+      "term": "Multimodal",
+      "termExplanation": "Able to accept or produce more than one type of media—such as text, images, sound and video—inside one system.",
+      "sources": []
+    }
+  ]
+}

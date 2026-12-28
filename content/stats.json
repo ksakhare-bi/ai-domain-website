@@ -1,0 +1,73 @@
+{
+  "reportName": "Stanford’s AI Index 2026 (mostly describing 2025)",
+  "caveat": "Source links point to public summaries and digests of Stanford’s AI Index 2026 report.",
+  "homeHighlights": [
+    {
+      "id": "investment",
+      "value": "$581.7B",
+      "label": "Global corporate AI investment in 2025",
+      "context": "Up about 130% from 2024.",
+      "sourceLabel": "Stanford AI Index 2026 digest",
+      "sourceUrl": "https://www.digitalapplied.com/blog/stanford-ai-index-2026-numbers-that-matter-digest"
+    },
+    {
+      "id": "org-adoption",
+      "value": "88%",
+      "label": "Surveyed organisations using AI",
+      "context": "Up from 78%.",
+      "sourceLabel": "Stanford AI Index 2026 summary",
+      "sourceUrl": "https://lexica.net/stanford-hais-ai-index-report-2026/"
+    },
+    {
+      "id": "gen-ai-reach",
+      "value": "53%",
+      "label": "Population reached by generative AI in three years",
+      "context": "Faster than the PC or the internet.",
+      "sourceLabel": "Stanford AI Index 2026 summary",
+      "sourceUrl": "https://lexica.net/stanford-hais-ai-index-report-2026/"
+    }
+  ],
+  "business": {
+    "corporateInvestment": {
+      "year": 2025,
+      "amountBillions": 581.7,
+      "displayValue": "$581.7 billion",
+      "changeNote": "Up about 130% from 2024",
+      "sourceLabel": "digitalapplied.com",
+      "sourceUrl": "https://www.digitalapplied.com/blog/stanford-ai-index-2026-numbers-that-matter-digest"
+    },
+    "organisationAdoption": [
+      { "period": "Previous survey", "percent": 78 },
+      { "period": "Latest report", "percent": 88 }
+    ],
+    "adoptionSource": {
+      "label": "lexica.net",
+      "url": "https://lexica.net/stanford-hais-ai-index-report-2026/"
+    },
+    "populationReach": [
+      { "group": "Reached in 3 years", "percent": 53 },
+      { "group": "Not yet reached", "percent": 47 }
+    ],
+    "populationReachNote": "Faster than the PC or the internet.",
+    "populationReachSource": {
+      "label": "lexica.net",
+      "url": "https://lexica.net/stanford-hais-ai-index-report-2026/"
+    },
+    "agentsAtFullScale": {
+      "displayValue": "Single digits",
+      "description": "Use of AI agents at full scale was still in single digits.",
+      "sourceLabel": "pwalimbe.substack.com",
+      "sourceUrl": "https://pwalimbe.substack.com/p/what-the-stanford-2026-ai-index-actually"
+    },
+    "lesson": "Many organisations use AI, but using it is not the same as getting value from it."
+  },
+  "responsible": {
+    "incidents": [
+      { "period": "Earlier year", "count": 233 },
+      { "period": "Following year", "count": 362 }
+    ],
+    "description": "Documented AI incidents rose from 233 to 362 in a year, according to the AI Index.",
+    "sourceLabel": "pwalimbe.substack.com",
+    "sourceUrl": "https://pwalimbe.substack.com/p/what-the-stanford-2026-ai-index-actually"
+  }
+}

@@ -1,0 +1,407 @@
+{
+  "locale": "en",
+  "siteName": "AI Explained",
+  "domain": "Artificial Intelligence",
+  "tagline": "AI, explained so anyone can get it",
+  "homeQuestionHeading": "What do you want to know about AI?",
+  "promise": "Understand AI in about 10 minutes, by trying it rather than only reading about it.",
+  "ctaStart": "Start the journey",
+  "skipToContent": "Skip to main content",
+  "nav": {
+    "home": "Home",
+    "story": "Story of AI",
+    "howItWorks": "How it works",
+    "capabilities": "Capabilities",
+    "business": "Business of AI",
+    "trends": "Trends",
+    "responsible": "Responsible AI",
+    "about": "About"
+  },
+  "routes": [
+    {
+      "href": "/",
+      "navKey": "home",
+      "title": "Home",
+      "question": "What is this site and where do I start?"
+    },
+    {
+      "href": "/story",
+      "navKey": "story",
+      "title": "Story of AI",
+      "question": "How did we get here?"
+    },
+    {
+      "href": "/how-it-works",
+      "navKey": "howItWorks",
+      "title": "How it works",
+      "question": "What happens when I ask AI something?"
+    },
+    {
+      "href": "/capabilities",
+      "navKey": "capabilities",
+      "title": "Capabilities",
+      "question": "What can and can’t it do?"
+    },
+    {
+      "href": "/business",
+      "navKey": "business",
+      "title": "Business of AI",
+      "question": "Who builds it, who pays, where is the value?"
+    },
+    {
+      "href": "/trends",
+      "navKey": "trends",
+      "title": "Trends",
+      "question": "What is happening now?"
+    },
+    {
+      "href": "/responsible",
+      "navKey": "responsible",
+      "title": "Responsible AI",
+      "question": "What can go wrong?"
+    },
+    {
+      "href": "/about",
+      "navKey": "about",
+      "title": "About",
+      "question": "Who made this, and from which sources?"
+    }
+  ],
+  "userJourneys": [
+    {
+      "visitor": "Beginner",
+      "steps": [
+        { "label": "Home", "href": "/" },
+        { "label": "How it works", "href": "/how-it-works" },
+        { "label": "Capabilities", "href": "/capabilities" }
+      ],
+      "endsWith": "Understands what AI can and can’t do"
+    },
+    {
+      "visitor": "Student",
+      "steps": [
+        { "label": "Home", "href": "/" },
+        { "label": "Story of AI", "href": "/story" },
+        { "label": "How it works", "href": "/how-it-works" }
+      ],
+      "endsWith": "Can explain tokens and training"
+    },
+    {
+      "visitor": "Business owner",
+      "steps": [
+        { "label": "Home", "href": "/" },
+        { "label": "Business", "href": "/business" },
+        { "label": "Responsible AI", "href": "/responsible" }
+      ],
+      "endsWith": "Knows uses and risks"
+    }
+  ],
+  "audiences": [
+    {
+      "visitor": "Curious beginner",
+      "wants": "What is AI? Will it affect me?",
+      "gets": "Plain-language explanations and small interactive examples"
+    },
+    {
+      "visitor": "Student",
+      "wants": "How does it work?",
+      "gets": "A step-by-step visual journey"
+    },
+    {
+      "visitor": "Business owner",
+      "wants": "Where can it help, and what are the risks?",
+      "gets": "Use cases by industry and a checklist"
+    }
+  ],
+  "howItWorksSteps": [
+    {
+      "id": "data",
+      "step": 1,
+      "title": "Data",
+      "summary": "AI learns from many examples.",
+      "analogy": "Like learning to recognise cats by looking through thousands of labelled photos instead of memorising a checklist of ear shapes.",
+      "term": "Data",
+      "termExplanation": "The large collection of examples—text, pictures, sound or numbers—used to teach a system.",
+      "imageAlt": "Diagram showing many small example cards flowing into a single AI learning box."
+    },
+    {
+      "id": "training",
+      "step": 2,
+      "title": "Training",
+      "summary": "It guesses, checks the error and adjusts, over and over.",
+      "analogy": "Like practising free throws: you shoot, see how far off you were, tweak your aim slightly and try again.",
+      "term": "Training",
+      "termExplanation": "The repeating practice cycle where a model adjusts its internal settings to make smaller mistakes.",
+      "imageAlt": "Cycle diagram connecting Guess, Check the error, and Adjust with repeating arrows."
+    },
+    {
+      "id": "tokens",
+      "step": 3,
+      "title": "Tokens",
+      "summary": "Text is broken into small pieces.",
+      "analogy": "Like cutting a sentence into puzzle pieces—whole short words, parts of longer words and punctuation marks—so a computer can work with them.",
+      "term": "Token",
+      "termExplanation": "A small piece of text (often a word, part of a word or punctuation) that a model reads and writes.",
+      "imageAlt": "Diagram splitting a sentence bar into individual smaller rounded token blocks."
+    },
+    {
+      "id": "prediction",
+      "step": 4,
+      "title": "Prediction",
+      "summary": "A language model repeatedly picks a likely next piece.",
+      "analogy": "Like phone autocomplete, only scaled way up: after each piece it writes, it looks at the whole context and picks another likely piece.",
+      "term": "Language model",
+      "termExplanation": "An AI system trained on text to estimate which piece of text is most likely to come next while writing the answer.",
+      "imageAlt": "Diagram showing a short prompt followed by three candidate next tokens with different probability bar heights."
+    },
+    {
+      "id": "checking",
+      "step": 5,
+      "title": "Checking",
+      "summary": "Answers can sound confident and still be wrong.",
+      "analogy": "Like a smooth storyteller who fills in forgotten details convincingly—you still verify important facts against a reliable source.",
+      "term": "A confident but wrong answer",
+      "termExplanation": "A reply that reads smoothly and confidently even though a fact or detail is made up or incorrect.",
+      "imageAlt": "Diagram showing an answer speech bubble passing through a magnifying glass checklist before being accepted."
+    }
+  ],
+  "aiLayers": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "explanation": "The broad field of building computer systems that perform tasks usually needing human judgement."
+    },
+    {
+      "id": "ml",
+      "name": "Machine learning",
+      "explanation": "Part of AI where systems learn patterns from examples instead of following only hand-written rules."
+    },
+    {
+      "id": "dl",
+      "name": "Deep learning",
+      "explanation": "Part of machine learning using many stacked layers to find complex patterns in text, images or sound."
+    },
+    {
+      "id": "genai",
+      "name": "Generative AI",
+      "explanation": "Powered by deep learning to create new text, images, audio, video or code."
+    }
+  ],
+  "capabilities": {
+    "goodAt": [
+      "Drafting, summarising and translating",
+      "Writing and fixing code",
+      "Recognising images and speech",
+      "Finding patterns in large data",
+      "Creating images, audio and video"
+    ],
+    "beCarefulWith": [
+      "Facts that haven’t been checked",
+      "Important decisions without human review",
+      "Unusual situations unlike its training",
+      "Fairness, when the data is biased",
+      "Telling real content from fake"
+    ],
+    "gameItems": [
+      {
+        "id": "drafting",
+        "prompt": "Drafting a first email, summarising a long note, or translating text",
+        "answer": "good",
+        "reason": "AI is often good at drafting, summarising and translating, though a person should still review the final message."
+      },
+      {
+        "id": "unchecked-facts",
+        "prompt": "Relying on an AI answer for a key date or fact without checking a source",
+        "answer": "careful",
+        "reason": "Be careful with facts that haven’t been checked. Answers can sound confident and still be wrong."
+      },
+      {
+        "id": "code",
+        "prompt": "Writing a starter snippet or spotting a mistake in code",
+        "answer": "good",
+        "reason": "AI is often good at writing and fixing code, especially when you test the result."
+      },
+      {
+        "id": "important-decisions",
+        "prompt": "Approving or rejecting a serious decision automatically with no human review",
+        "answer": "careful",
+        "reason": "Be careful with important decisions without human review."
+      },
+      {
+        "id": "images-speech",
+        "prompt": "Transcribing spoken audio or recognising objects in a photo",
+        "answer": "good",
+        "reason": "AI is often good at recognising images and speech."
+      },
+      {
+        "id": "unusual-situations",
+        "prompt": "Handling a rare edge case completely unlike anything in its training examples",
+        "answer": "careful",
+        "reason": "Be careful with unusual situations unlike its training."
+      },
+      {
+        "id": "patterns",
+        "prompt": "Scanning large sets of data to spot repeating trends or groupings",
+        "answer": "good",
+        "reason": "AI is often good at finding patterns in large data."
+      },
+      {
+        "id": "fairness-bias",
+        "prompt": "Judging people fairly when past training data reflects unfair habits",
+        "answer": "careful",
+        "reason": "Be careful with fairness when the data is biased—bias in examples carries into outputs."
+      },
+      {
+        "id": "creating-media",
+        "prompt": "Creating draft images, audio or video clips from a description",
+        "answer": "good",
+        "reason": "AI is often good at creating images, audio and video."
+      },
+      {
+        "id": "real-vs-fake",
+        "prompt": "Deciding on its own whether a photo or clip is genuine or a deepfake",
+        "answer": "careful",
+        "reason": "Be careful with telling real content from fake."
+      }
+    ],
+    "industries": [
+      {
+        "id": "healthcare",
+        "name": "Healthcare",
+        "useCase": "Helping flag patterns in medical images and summarising patient notes for clinicians to review.",
+        "watchOut": "Important medical decisions still require qualified human review and checked facts."
+      },
+      {
+        "id": "education",
+        "name": "Education",
+        "useCase": "Explaining tricky concepts in plain language, drafting practice questions and translating study guides.",
+        "watchOut": "Students need to verify facts and keep doing their own thinking."
+      },
+      {
+        "id": "farming",
+        "name": "Farming",
+        "useCase": "Spotting patterns in crop photos and weather data to help growers inspect problems sooner.",
+        "watchOut": "Unusual weather or soil conditions unlike training examples can trip up predictions."
+      },
+      {
+        "id": "banking",
+        "name": "Banking",
+        "useCase": "Finding unusual patterns in large transaction logs and drafting customer-support replies.",
+        "watchOut": "Guard against biased data and avoid high-stakes account decisions without human review."
+      },
+      {
+        "id": "retail",
+        "name": "Retail",
+        "useCase": "Summarising customer feedback, drafting product descriptions and spotting buying patterns.",
+        "watchOut": "Check privacy rules for customer data and verify generated descriptions."
+      },
+      {
+        "id": "transport",
+        "name": "Transport",
+        "useCase": "Recognising signs or speech inside vehicles and finding routing patterns in large traffic data.",
+        "watchOut": "Rare, unusual road situations unlike training examples demand extra care."
+      }
+    ],
+    "ownerChecklist": [
+      "Are facts checked against a trusted source before they reach customers?",
+      "Is there human review for any important decision?",
+      "Have you considered unusual situations unlike the AI’s training data?",
+      "Have you checked for bias and fairness in the data you feed it?",
+      "Do you have a way to verify whether media or content is real?"
+    ]
+  },
+  "businessLayers": [
+    {
+      "layer": "Chips",
+      "sells": "Computing hardware",
+      "examples": "NVIDIA, AMD",
+      "note": "Specialised hardware built to train and run AI systems quickly."
+    },
+    {
+      "layer": "Cloud",
+      "sells": "Rented computing power",
+      "examples": "AWS, Microsoft Azure, Google Cloud",
+      "note": "Large data centres that let businesses rent computing power instead of buying racks of machines."
+    },
+    {
+      "layer": "Models",
+      "sells": "The AI “brain”, paid per use or by subscription",
+      "examples": "OpenAI, Anthropic, Google",
+      "note": "Core AI models trained on vast collections of examples and offered to people or builders."
+    },
+    {
+      "layer": "Applications",
+      "sells": "Products people use",
+      "examples": "Chat assistants, coding tools, design tools",
+      "note": "Everyday apps that turn a model into something useful for work, study or creativity."
+    },
+    {
+      "layer": "Services",
+      "sells": "Help adopting AI",
+      "examples": "Consulting and integration firms",
+      "note": "Teams that help organisations choose tools, connect them to existing work and manage risks."
+    }
+  ],
+  "responsibleTopics": [
+    {
+      "id": "wrong-answers",
+      "title": "Wrong answers",
+      "summary": "AI can give a confident but wrong answer—reading smoothly while getting an important fact wrong.",
+      "term": "Verification",
+      "termExplanation": "Checking an AI claim against a reliable original source before acting on it."
+    },
+    {
+      "id": "bias",
+      "title": "Bias",
+      "summary": "When training data reflects unfair patterns, AI outputs can repeat or amplify them.",
+      "term": "Bias",
+      "termExplanation": "Uneven or unfair patterns baked into the examples an AI learned from."
+    },
+    {
+      "id": "privacy",
+      "title": "Privacy",
+      "summary": "Information you type or upload may be sensitive, so avoid sharing personal, private or confidential data carelessly.",
+      "term": "Privacy",
+      "termExplanation": "Protecting personal or business details from being stored, exposed or reused without permission."
+    },
+    {
+      "id": "deepfakes",
+      "title": "Deepfakes",
+      "summary": "AI can create realistic images, audio and video, making it harder to tell real content from fake.",
+      "term": "Deepfake",
+      "termExplanation": "A synthetic image, voice recording or video created with AI to imitate someone or something real."
+    },
+    {
+      "id": "jobs",
+      "title": "Jobs",
+      "summary": "Cheaper, smaller models make more repeatable tasks practical to automate, changing how some work is done.",
+      "term": "Automation",
+      "termExplanation": "Using software to handle parts of a task that used to be done manually."
+    },
+    {
+      "id": "energy",
+      "title": "Energy use",
+      "summary": "Training and running large models requires significant computing hardware and electricity inside cloud data centres.",
+      "term": "Data centre",
+      "termExplanation": "A large building full of specialised computers that train and run AI systems."
+    },
+    {
+      "id": "regulation",
+      "title": "Regulation",
+      "summary": "Rules and oversight are evolving as organisations, governments and the public respond to rising AI incidents.",
+      "term": "Regulation",
+      "termExplanation": "Laws and shared standards meant to keep AI use safe, fair and accountable."
+    }
+  ],
+  "safetyTips": [
+    "Verify important facts against a reliable source before sharing or acting on them.",
+    "Never paste private, personal or confidential details into a tool you do not control.",
+    "Pause on surprising images, voices or videos—check where they came from to guard against deepfakes.",
+    "Look out for one-sided or unfair answers, especially when decisions affect real people.",
+    "Keep a human in charge of important choices in health, money, law or work."
+  ],
+  "footer": {
+    "simulatedNote": "Interactive demos run in your browser using prepared examples.",
+    "languageNote": "English"
+  }
+}

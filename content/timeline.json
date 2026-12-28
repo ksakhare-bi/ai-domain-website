@@ -1,0 +1,65 @@
+[
+  {
+    "id": "1950",
+    "year": "1950",
+    "title": "Can machines think?",
+    "summary": "Alan Turing asks whether machines can think.",
+    "detail": "This question kicked off decades of thinking about whether software could imitate human reasoning, not just follow fixed calculations.",
+    "term": "Thinking machine",
+    "termExplanation": "A machine able to perform tasks that usually require human thought."
+  },
+  {
+    "id": "1956",
+    "year": "1956",
+    "title": "The name artificial intelligence",
+    "summary": "The term “artificial intelligence” takes hold at the Dartmouth workshop.",
+    "detail": "The Dartmouth workshop gave researchers a shared name for the field: building computer systems that can learn, reason or solve problems.",
+    "term": "Artificial intelligence (AI)",
+    "termExplanation": "Software built to perform tasks that normally need human judgement, such as reading, recognising images or drafting text."
+  },
+  {
+    "id": "1997",
+    "year": "1997",
+    "title": "Deep Blue wins at chess",
+    "summary": "IBM’s Deep Blue beats the world chess champion.",
+    "detail": "It showed a computer could beat the best human player in a game with clear rules by searching through huge numbers of possible moves.",
+    "term": "Rule-based search",
+    "termExplanation": "Looking ahead through possible options using programmed rules rather than learning from everyday examples."
+  },
+  {
+    "id": "2012",
+    "year": "2012",
+    "title": "Image recognition leaps forward",
+    "summary": "Deep learning makes a big leap in image recognition.",
+    "detail": "Instead of humans describing every visual rule, systems trained on many labelled pictures got much better at recognising what was in an image.",
+    "term": "Deep learning",
+    "termExplanation": "A type of machine learning that uses many stacked layers of simple steps to spot patterns in examples such as photos or sound."
+  },
+  {
+    "id": "2017",
+    "year": "2017",
+    "title": "The Transformer design",
+    "summary": "The Transformer design is published; today’s chatbots build on it.",
+    "detail": "This way of organising a model made it far better at handling long stretches of text and weighing how words relate to each other.",
+    "term": "Transformer",
+    "termExplanation": "The underlying design used by today’s chatbots to process text and predict likely next pieces."
+  },
+  {
+    "id": "2022",
+    "year": "2022",
+    "title": "ChatGPT reaches the public",
+    "summary": "ChatGPT brings AI to the general public.",
+    "detail": "For the first time, millions of people without technical backgrounds could type a plain question and get a written reply in seconds.",
+    "term": "Chatbot",
+    "termExplanation": "A program you talk to in ordinary language that responds by predicting likely next pieces of text."
+  },
+  {
+    "id": "2025-26",
+    "year": "2025–26",
+    "title": "AI agents emerge",
+    "summary": "AI agents start carrying out multi-step tasks.",
+    "detail": "Rather than only answering one prompt in a chat window, newer systems begin working through several steps toward a task—though full-scale use in organisations was still in single digits in 2025.",
+    "term": "AI agent",
+    "termExplanation": "AI that completes multi-step tasks, not only chats."
+  }
+]
