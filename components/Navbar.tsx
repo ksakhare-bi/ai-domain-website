@@ -27,11 +27,6 @@ const learnRoutes = [
     title: "Responsible AI",
     question: "What can go wrong?",
   },
-  {
-    href: "/about",
-    title: "About",
-    question: "Who made this, and from which sources?",
-  },
 ];
 
 export function Navbar() {
@@ -108,7 +103,7 @@ export function Navbar() {
           className="inline-flex items-center gap-2 text-[13px] font-medium tracking-[0.015em] text-[var(--fg)] transition-colors hover:text-[var(--primary)] sm:text-[14px]"
         >
           <SparkleIcon className="h-3.5 w-3.5 text-[var(--primary-bright)]" />
-          <span>Trends updated 28 December 2026 — see what is happening in AI now</span>
+          <span>Trends updated 28 December 2026: see what is happening in AI now</span>
           <ArrowRight className="h-3.5 w-3.5 text-[var(--fg-muted)]" aria-hidden="true" />
         </Link>
       </div>

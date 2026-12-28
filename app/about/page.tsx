@@ -9,20 +9,20 @@ import trendsData from "@/content/trends.json";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "About AI Explained — what this interactive guide covers, how the demos work and the sources behind every figure.",
+    "About AI Explained: what this interactive guide covers, how the demos work and the sources behind every figure.",
 };
 
 const referencedSources = [
   {
-    label: "Global corporate AI investment — Stanford AI Index 2026 digest",
+    label: "Global corporate AI investment (Stanford AI Index 2026 digest)",
     url: statsData.business.corporateInvestment.sourceUrl,
   },
   {
-    label: "Organisation adoption and generative AI reach — Stanford AI Index 2026 summary",
+    label: "Organisation adoption and generative AI reach (Stanford AI Index 2026 summary)",
     url: statsData.business.adoptionSource.url,
   },
   {
-    label: "Agents at full scale and documented AI incidents — AI Index analysis",
+    label: "Agents at full scale and documented AI incidents (AI Index analysis)",
     url: statsData.business.agentsAtFullScale.sourceUrl,
   },
   ...trendsData.items.flatMap((item) => item.sources),

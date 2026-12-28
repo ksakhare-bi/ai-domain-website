@@ -285,7 +285,7 @@ export function CanAIDoThisGame() {
                   <AlertTriangle className="h-4 w-4 text-[var(--caution)]" aria-hidden="true" />
                 )}
                 <span>
-                  {guess === current.answer ? "Right answer — " : "Worth noting — "}
+                  {guess === current.answer ? "Right answer: " : "Worth noting: "}
                   {current.answer === "good" ? "Good at" : "Be careful"}
                 </span>
               </p>

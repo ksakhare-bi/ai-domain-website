@@ -76,7 +76,7 @@ function DataStepDemo() {
       </div>
       <p className="small-note font-medium text-[var(--fg-muted)]" aria-live="polite">
         {selected.length === 0
-          ? "No examples selected—AI needs examples to learn from."
+          ? "No examples selected. AI needs examples to learn from."
           : `${selected.length} of ${DATA_BUCKETS.length} example types feeding into the model.`}
       </p>
     </div>
@@ -159,7 +159,7 @@ function CheckingStepDemo() {
           Example reply
         </p>
         <p className="mt-2 text-[16px] leading-7 text-[var(--fg)]">
-          “An important fact for your business report sounds completely certain—with no
+          “An important fact for your business report sounds completely certain, with no
           source link.”
         </p>
       </div>
@@ -197,12 +197,12 @@ function CheckingStepDemo() {
             {choice === "check" ? (
               <>
                 <CheckCircle2 className="h-4 w-4 text-[var(--success)]" aria-hidden="true" />
-                <span>Good call — always verify</span>
+                <span>Good call: always verify</span>
               </>
             ) : (
               <>
                 <AlertTriangle className="h-4 w-4 text-[var(--caution)]" aria-hidden="true" />
-                <span>Be careful — could be a confident but wrong answer</span>
+                <span>Be careful: could be a confident but wrong answer</span>
               </>
             )}
           </p>

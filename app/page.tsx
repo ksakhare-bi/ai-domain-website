@@ -67,7 +67,7 @@ const PASTEL_BANNERS = [
 
 export const metadata: Metadata = {
   title: {
-    absolute: `${dict.siteName} — ${dict.tagline}`,
+    absolute: `${dict.siteName}: ${dict.tagline}`,
   },
   description: dict.promise,
 };
@@ -237,7 +237,7 @@ export default function HomePage() {
                     · Chapter
                   </p>
                   <h3 className="text-[18px] font-medium leading-[1.45] tracking-[-0.015em] text-[var(--fg)] transition-colors group-hover:text-[var(--primary)]">
-                    {page.title} — {page.question}
+                    {page.title}: {page.question}
                   </h3>
                 </Link>
               );

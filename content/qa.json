@@ -10,7 +10,7 @@
       "id": "what-is-ai",
       "question": "What is AI?",
       "keywords": ["what is ai", "define ai", "explain ai", "meaning of ai", "artificial intelligence"],
-      "answer": "Artificial intelligence (AI) means building computer systems that learn from many examples to do tasks that usually need human judgement—like drafting text, spotting patterns in data, or recognising images and speech. Inside AI sits machine learning, inside that is deep learning, and generative AI sits at the centre to create new text, images, audio and video.",
+      "answer": "Artificial intelligence (AI) means building computer systems that learn from many examples to do tasks that usually need human judgement, like drafting text, spotting patterns in data, or recognising images and speech. Inside AI sits machine learning, inside that is deep learning, and generative AI sits at the centre to create new text, images, audio and video.",
       "tokens": ["What", " is", " AI", "?"],
       "nextWordPreview": {
         "prompt": "Artificial intelligence means",
@@ -21,8 +21,8 @@
         ]
       },
       "sources": [
-        { "label": "How it works — AI layers", "href": "/how-it-works", "external": false },
-        { "label": "Story of AI — 1956 Dartmouth workshop", "href": "/story", "external": false }
+        { "label": "How it works: AI layers", "href": "/how-it-works", "external": false },
+        { "label": "Story of AI: 1956 Dartmouth workshop", "href": "/story", "external": false }
       ],
       "related": [
         "How does a chatbot work?",
@@ -34,7 +34,7 @@
       "id": "will-it-take-jobs",
       "question": "Will it take jobs?",
       "keywords": ["job", "jobs", "work", "replace", "career", "automate", "employment"],
-      "answer": "Cheaper, smaller AI models make more repeatable tasks practical to automate, which changes how some work is done. Many organisations already experiment with AI—88% of surveyed organisations use it—yet full-scale use of AI agents was still in single digits in 2025. That is why the key lesson today is that using AI is not the same as getting value from it, and keeping human review for important decisions remains essential.",
+      "answer": "Cheaper, smaller AI models make more repeatable tasks practical to automate, which changes how some work is done. Many organisations already experiment with AI (88% of surveyed organisations use it), yet full-scale use of AI agents was still in single digits in 2025. That is why the key lesson today is that using AI is not the same as getting value from it, and keeping human review for important decisions remains essential.",
       "tokens": ["Will", " it", " take", " jobs", "?"],
       "nextWordPreview": {
         "prompt": "Cheaper, smaller models make",
@@ -71,7 +71,7 @@
       "id": "how-does-chatbot-work",
       "question": "How does a chatbot work?",
       "keywords": ["chatbot", "how does", "work", "token", "tokens", "predict", "transformer"],
-      "answer": "A chatbot reads your sentence by breaking it into small pieces called tokens—whole short words, parts of longer words and punctuation. While writing the answer, a Transformer-based language model repeatedly picks a likely next piece based on patterns it learned during training. Because it predicts likely text rather than checking a fact sheet, it can produce a confident but wrong answer.",
+      "answer": "A chatbot reads your sentence by breaking it into small pieces called tokens: whole short words, parts of longer words and punctuation. While writing the answer, a Transformer-based language model repeatedly picks a likely next piece based on patterns it learned during training. Because it predicts likely text rather than checking a fact sheet, it can produce a confident but wrong answer.",
       "tokens": ["How", " does", " a", " chat", "bot", " work", "?"],
       "nextWordPreview": {
         "prompt": "A chatbot breaks text into",
@@ -82,8 +82,8 @@
         ]
       },
       "sources": [
-        { "label": "How it works — 5 steps & live demos", "href": "/how-it-works", "external": false },
-        { "label": "Story of AI — 2017 Transformer & 2022 ChatGPT", "href": "/story", "external": false }
+        { "label": "How it works: 5 steps & live demos", "href": "/how-it-works", "external": false },
+        { "label": "Story of AI: 2017 Transformer & 2022 ChatGPT", "href": "/story", "external": false }
       ],
       "related": [
         "Can AI make mistakes?",
@@ -106,7 +106,7 @@
         ]
       },
       "sources": [
-        { "label": "Responsible AI — risks & 5 safety tips", "href": "/responsible", "external": false },
+        { "label": "Responsible AI: risks & 5 safety tips", "href": "/responsible", "external": false },
         {
           "label": "AI Index analysis (233 to 362 incidents)",
           "href": "https://pwalimbe.substack.com/p/what-the-stanford-2026-ai-index-actually",
@@ -134,7 +134,7 @@
         ]
       },
       "sources": [
-        { "label": "Business of AI — five layers", "href": "/business", "external": false },
+        { "label": "Business of AI: five layers", "href": "/business", "external": false },
         {
           "label": "Stanford AI Index 2026 digest ($581.7B)",
           "href": "https://www.digitalapplied.com/blog/stanford-ai-index-2026-numbers-that-matter-digest",
@@ -162,7 +162,7 @@
         ]
       },
       "sources": [
-        { "label": "Trends — last updated 28 December 2026", "href": "/trends", "external": false },
+        { "label": "Trends: last updated 28 December 2026", "href": "/trends", "external": false },
         {
           "label": "AI 2026 year in review (GPT-6.3 Astra)",
           "href": "https://www.devjpt.com/en/blog/ai-2026-year-in-review/",

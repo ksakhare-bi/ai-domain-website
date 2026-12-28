@@ -60,7 +60,7 @@ const SLIDES: AccordionSlide[] = [
     title: "Business of AI",
     question: "Who builds it, who pays, where is the value?",
     description:
-      "Explore five stacked industry layers—from Chips to Services—plus investment and adoption figures from Stanford’s AI Index 2026.",
+      "Explore five stacked industry layers (from Chips to Services), plus investment and adoption figures from Stanford’s AI Index 2026.",
     href: "/business",
     cta: "Explore Business",
     image: "/images/accordion/business.jpg",
@@ -72,7 +72,7 @@ const SLIDES: AccordionSlide[] = [
     title: "Responsible AI",
     question: "What can go wrong?",
     description:
-      "One risk per section covering wrong answers, bias, privacy, deepfakes, jobs, energy and regulation—ending with five safety tips.",
+      "One risk per section covering wrong answers, bias, privacy, deepfakes, jobs, energy and regulation, ending with five safety tips.",
     href: "/responsible",
     cta: "Read Safety Guide",
     image: "/images/accordion/responsible.jpg",

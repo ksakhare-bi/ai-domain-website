@@ -28,7 +28,7 @@ export default function BusinessPage() {
           variant="business"
           compact
           alt="Five translucent pastel horizontal planes representing Chips, Cloud, Models, Applications and Services."
-          caption="Chips, Cloud, Models, Applications and Services—connected in one stack."
+          caption="Chips, Cloud, Models, Applications and Services connected in one stack."
         />
       </PageHeroBand>
 

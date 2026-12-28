@@ -26,7 +26,7 @@ export default function CapabilitiesPage() {
           src="/images/capabilities-light.jpg"
           alt="Serene light botanical sage sine-wave audio lines, delicate concentric vision rings and a minimal pastel dot matrix."
           priority
-          caption="Speech, vision, language and pattern signals—paired with human review."
+          caption="Speech, vision, language and pattern signals paired with human review."
         />
       </PageHeroBand>
 

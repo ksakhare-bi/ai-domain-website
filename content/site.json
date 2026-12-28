@@ -121,7 +121,7 @@
       "summary": "AI learns from many examples.",
       "analogy": "Like learning to recognise cats by looking through thousands of labelled photos instead of memorising a checklist of ear shapes.",
       "term": "Data",
-      "termExplanation": "The large collection of examples—text, pictures, sound or numbers—used to teach a system.",
+      "termExplanation": "The large collection of examples (text, pictures, sound or numbers) used to teach a system.",
       "imageAlt": "Diagram showing many small example cards flowing into a single AI learning box."
     },
     {
@@ -139,7 +139,7 @@
       "step": 3,
       "title": "Tokens",
       "summary": "Text is broken into small pieces.",
-      "analogy": "Like cutting a sentence into puzzle pieces—whole short words, parts of longer words and punctuation marks—so a computer can work with them.",
+      "analogy": "Like cutting a sentence into puzzle pieces (whole short words, parts of longer words and punctuation marks) so a computer can work with them.",
       "term": "Token",
       "termExplanation": "A small piece of text (often a word, part of a word or punctuation) that a model reads and writes.",
       "imageAlt": "Diagram splitting a sentence bar into individual smaller rounded token blocks."
@@ -159,7 +159,7 @@
       "step": 5,
       "title": "Checking",
       "summary": "Answers can sound confident and still be wrong.",
-      "analogy": "Like a smooth storyteller who fills in forgotten details convincingly—you still verify important facts against a reliable source.",
+      "analogy": "Like a smooth storyteller who fills in forgotten details convincingly. You still verify important facts against a reliable source.",
       "term": "A confident but wrong answer",
       "termExplanation": "A reply that reads smoothly and confidently even though a fact or detail is made up or incorrect.",
       "imageAlt": "Diagram showing an answer speech bubble passing through a magnifying glass checklist before being accepted."
@@ -249,7 +249,7 @@
         "id": "fairness-bias",
         "prompt": "Judging people fairly when past training data reflects unfair habits",
         "answer": "careful",
-        "reason": "Be careful with fairness when the data is biased—bias in examples carries into outputs."
+        "reason": "Be careful with fairness when the data is biased, since bias in examples carries into outputs."
       },
       {
         "id": "creating-media",
@@ -346,7 +346,7 @@
     {
       "id": "wrong-answers",
       "title": "Wrong answers",
-      "summary": "AI can give a confident but wrong answer—reading smoothly while getting an important fact wrong.",
+      "summary": "AI can give a confident but wrong answer, reading smoothly while getting an important fact wrong.",
       "term": "Verification",
       "termExplanation": "Checking an AI claim against a reliable original source before acting on it."
     },
@@ -396,7 +396,7 @@
   "safetyTips": [
     "Verify important facts against a reliable source before sharing or acting on them.",
     "Never paste private, personal or confidential details into a tool you do not control.",
-    "Pause on surprising images, voices or videos—check where they came from to guard against deepfakes.",
+    "Pause on surprising images, voices or videos and check where they came from to guard against deepfakes.",
     "Look out for one-sided or unfair answers, especially when decisions affect real people.",
     "Keep a human in charge of important choices in health, money, law or work."
   ],

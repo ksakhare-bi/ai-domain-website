@@ -32,7 +32,7 @@ const dict = getDictionary();
 
 export const metadata: Metadata = {
   title: {
-    default: `${dict.siteName} — ${dict.tagline}`,
+    default: `${dict.siteName}: ${dict.tagline}`,
     template: `%s | ${dict.siteName}`,
   },
   description: dict.promise,

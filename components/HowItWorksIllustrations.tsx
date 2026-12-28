@@ -175,7 +175,7 @@ export function NestedAIDiagram() {
 
             <rect x="112" y="246" width="416" height="40" rx="12" fill="var(--highlight-solid)" stroke="var(--highlight-border)" strokeWidth="1.4" />
             <text x="320" y="271" textAnchor="middle" fill="var(--highlight-text)" fontSize="14" fontWeight="600">
-              Generative AI — creates text, images, audio &amp; video
+              Generative AI: creates text, images, audio &amp; video
             </text>
           </svg>
         </div>

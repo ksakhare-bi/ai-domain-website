@@ -173,7 +173,7 @@ export function NextWordDemo({ compact = false }: { compact?: boolean }) {
             </button>
           ))}
           <p className="small-note text-[var(--fg-muted)]">
-            Sample probabilities are prepared for this demo—no live AI service is used.
+            Sample probabilities are prepared for this demo. No live AI service is used.
           </p>
         </div>
       )}
