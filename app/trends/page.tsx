@@ -19,16 +19,6 @@ export default function TrendsPage() {
         description={`What is happening now? A dated editorial brief as of ${trendsData.asOf}.`}
         tint="saffron"
       >
-        <div className="mb-6 flex justify-center">
-          <div className="inline-flex flex-wrap items-center justify-center gap-2 rounded-full border border-[var(--border)] bg-[var(--surface)] px-4 py-2 text-[13px] text-[var(--fg-secondary)]">
-            <span className="h-2 w-2 rounded-full bg-[var(--caution)]" aria-hidden="true" />
-            <span className="font-medium text-[var(--fg)]">
-              Updated {trendsData.lastUpdated}
-            </span>
-            <span className="text-[var(--fg-muted)]">— {trendsData.note}</span>
-          </div>
-        </div>
-
         <SarvamBannerArt
           variant="trends"
           compact
