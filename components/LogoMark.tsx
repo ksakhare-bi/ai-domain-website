@@ -12,11 +12,10 @@ export function SparkleIcon({ className = "h-4 w-4" }: { className?: string }) {
 }
 
 export function LogoMark({ name }: { name: string }) {
-  const lower = name.toLowerCase();
   return (
     <span className="inline-flex shrink-0 items-center gap-2 whitespace-nowrap font-sans text-[19px] font-semibold tracking-[-0.03em] text-[var(--fg)] sm:text-[20px]">
       <SparkleIcon className="h-4 w-4 shrink-0 text-[var(--primary)]" />
-      <span>{lower}</span>
+      <span>{name}</span>
     </span>
   );
 }

@@ -110,7 +110,7 @@ export function Footer() {
         className="pointer-events-none select-none overflow-hidden px-4 pb-24 text-center md:pb-3"
       >
         <p className="font-display text-[14vw] font-medium leading-[1.08] tracking-[-0.04em] text-transparent bg-clip-text bg-[linear-gradient(120deg,rgba(238,121,68,0.26)_0%,rgba(85,106,220,0.28)_50%,rgba(110,163,53,0.22)_100%)]">
-          ai explained
+          AI Explained
         </p>
       </div>
     </footer>

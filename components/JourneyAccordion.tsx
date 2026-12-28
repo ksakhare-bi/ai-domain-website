@@ -4,7 +4,6 @@ import { ArrowRight, Plus } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
-import { SarvamBannerThumb } from "@/components/SarvamBannerArt";
 
 interface AccordionSlide {
   id: string;
@@ -14,9 +13,8 @@ interface AccordionSlide {
   description: string;
   href: string;
   cta: string;
-  image?: string;
+  image: string;
   imageAlt: string;
-  artVariant?: "business" | "responsible";
 }
 
 const SLIDES: AccordionSlide[] = [
@@ -29,8 +27,8 @@ const SLIDES: AccordionSlide[] = [
       "Walk through seven turning points from 1950 to 2025–26, clicking any year to read a plain-language explanation.",
     href: "/story",
     cta: "Explore Story",
-    image: "/images/story-timeline.jpg",
-    imageAlt: "Minimal indigo grid dissolving into neural flow curves and a geometric constellation",
+    image: "/images/accordion/story.jpg",
+    imageAlt: "Glowing curved pathway linking five geometric AI eras",
   },
   {
     id: "how-it-works",
@@ -41,8 +39,8 @@ const SLIDES: AccordionSlide[] = [
       "Step through data, training, tokens, prediction and checking beside live interactive demos you can type into.",
     href: "/how-it-works",
     cta: "Try How it works",
-    image: "/images/how-it-works-machine.jpg",
-    imageAlt: "Translucent vellum transformer layers connected by indigo and saffron curves",
+    image: "/images/accordion/how-it-works.jpg",
+    imageAlt: "Cutaway frosted glass learning machine with warm gold tokens",
   },
   {
     id: "capabilities",
@@ -53,8 +51,8 @@ const SLIDES: AccordionSlide[] = [
       "Filter by field to see cards marked Good at or Be careful, test yourself in the quiz, and run the owner checklist.",
     href: "/capabilities",
     cta: "Check Capabilities",
-    image: "/images/capabilities-light.jpg",
-    imageAlt: "Pastel sage wave lines, concentric vision rings and a minimal dot matrix",
+    image: "/images/accordion/capabilities.jpg",
+    imageAlt: "Glass balance scale between AI capabilities and human review",
   },
   {
     id: "business",
@@ -65,8 +63,8 @@ const SLIDES: AccordionSlide[] = [
       "Explore five stacked industry layers—from Chips to Services—plus investment and adoption figures from Stanford’s AI Index 2026.",
     href: "/business",
     cta: "Explore Business",
-    artVariant: "business",
-    imageAlt: "Five airy translucent pastel planes stacked vertically",
+    image: "/images/accordion/business.jpg",
+    imageAlt: "Five glowing translucent isometric industry layers stacked vertically",
   },
   {
     id: "responsible",
@@ -77,8 +75,8 @@ const SLIDES: AccordionSlide[] = [
       "One risk per section covering wrong answers, bias, privacy, deepfakes, jobs, energy and regulation—ending with five safety tips.",
     href: "/responsible",
     cta: "Read Safety Guide",
-    artVariant: "responsible",
-    imageAlt: "Concentric sage and indigo protective symmetry rings",
+    image: "/images/accordion/responsible.jpg",
+    imageAlt: "Frosted glass shield orbited by privacy, fairness and energy icons",
   },
 ];
 
@@ -123,21 +121,14 @@ export function JourneyAccordion() {
                     </div>
                   </div>
 
-                  <div className="relative aspect-[16/10] w-full max-w-[390px] shrink-0 overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--surface-subtle)]">
-                    {slide.image ? (
-                      <Image
-                        src={slide.image}
-                        alt={slide.imageAlt}
-                        fill
-                        sizes="390px"
-                        className="object-cover"
-                      />
-                    ) : (
-                      <SarvamBannerThumb
-                        variant={slide.artVariant ?? "business"}
-                        alt={slide.imageAlt}
-                      />
-                    )}
+                  <div className="relative aspect-[16/10] w-full max-w-[390px] shrink-0 overflow-hidden rounded-xl border border-[var(--border)] bg-[#0B1120]">
+                    <Image
+                      src={slide.image}
+                      alt={slide.imageAlt}
+                      fill
+                      sizes="390px"
+                      className="object-cover"
+                    />
                   </div>
                 </div>
               ) : (
@@ -193,21 +184,14 @@ export function JourneyAccordion() {
 
               {isOpen && (
                 <div className="showcase-glow space-y-4 px-5 pb-6">
-                  <div className="relative aspect-[16/9] w-full overflow-hidden rounded-xl border border-[var(--border)] bg-[var(--surface-subtle)]">
-                    {slide.image ? (
-                      <Image
-                        src={slide.image}
-                        alt={slide.imageAlt}
-                        fill
-                        sizes="(max-width: 1024px) 100vw, 480px"
-                        className="object-cover"
-                      />
-                    ) : (
-                      <SarvamBannerThumb
-                        variant={slide.artVariant ?? "business"}
-                        alt={slide.imageAlt}
-                      />
-                    )}
+                  <div className="relative aspect-[16/9] w-full overflow-hidden rounded-xl border border-[var(--border)] bg-[#0B1120]">
+                    <Image
+                      src={slide.image}
+                      alt={slide.imageAlt}
+                      fill
+                      sizes="(max-width: 1024px) 100vw, 480px"
+                      className="object-cover"
+                    />
                   </div>
                   <p className="text-[15px] font-medium text-[var(--fg)]">
                     {slide.question}
