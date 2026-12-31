@@ -43,9 +43,9 @@ export function Footer() {
             className="grid grid-cols-2 gap-8 sm:grid-cols-3"
           >
             <div className="space-y-3">
-              <h3 className="font-mono text-[12px] font-normal uppercase tracking-[0.1em] text-[var(--fg)]">
+              <p className="font-mono text-[12px] font-normal uppercase tracking-[0.1em] text-[var(--fg)]">
                 Learn
-              </h3>
+              </p>
               <ul className="space-y-1">
                 {learnLinks.map((link) => (
                   <li key={link.href}>
@@ -61,9 +61,9 @@ export function Footer() {
             </div>
 
             <div className="space-y-3">
-              <h3 className="font-mono text-[12px] font-normal uppercase tracking-[0.1em] text-[var(--fg)]">
+              <p className="font-mono text-[12px] font-normal uppercase tracking-[0.1em] text-[var(--fg)]">
                 Explore
-              </h3>
+              </p>
               <ul className="space-y-1">
                 {contextLinks.map((link) => (
                   <li key={link.href}>
@@ -79,9 +79,9 @@ export function Footer() {
             </div>
 
             <div className="space-y-3">
-              <h3 className="font-mono text-[12px] font-normal uppercase tracking-[0.1em] text-[var(--fg)]">
+              <p className="font-mono text-[12px] font-normal uppercase tracking-[0.1em] text-[var(--fg)]">
                 Site
-              </h3>
+              </p>
               <ul className="space-y-1">
                 {siteLinks.map((link) => (
                   <li key={link.href}>

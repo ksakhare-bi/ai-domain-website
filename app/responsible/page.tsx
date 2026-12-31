@@ -1,17 +1,21 @@
 import type { Metadata } from "next";
+import { BreadcrumbJsonLd } from "@/components/JsonLd";
 import { PageHeroBand } from "@/components/PageHeroBand";
 import { ResponsibleSplit } from "@/components/ResponsibleSplit";
 import { SarvamBannerArt } from "@/components/SarvamBannerArt";
+import { buildPageMetadata } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "Responsible AI",
+export const metadata: Metadata = buildPageMetadata({
+  title: "Responsible AI: Risks, Safety & Incidents",
   description:
-    "What can go wrong with AI? Review incident figures beside seven expandable risk areas and five everyday safety tips.",
-};
+    "Learn what can go wrong with AI across wrong answers, bias, privacy, deepfakes, jobs, energy use, and regulation, with five everyday safety habits to follow.",
+  path: "/responsible",
+});
 
 export default function ResponsiblePage() {
   return (
     <div>
+      <BreadcrumbJsonLd name="Responsible AI" path="/responsible" />
       <PageHeroBand
         eyebrow="Safety & ethics"
         title="Responsible AI"

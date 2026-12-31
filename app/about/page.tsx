@@ -1,16 +1,19 @@
 import { ArrowUpRight } from "lucide-react";
 import type { Metadata } from "next";
+import { BreadcrumbJsonLd } from "@/components/JsonLd";
 import { PageHeroBand } from "@/components/PageHeroBand";
 import { SarvamBannerArt } from "@/components/SarvamBannerArt";
 import AboutNote from "@/content/about-note.mdx";
 import statsData from "@/content/stats.json";
 import trendsData from "@/content/trends.json";
+import { buildPageMetadata } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "About",
+export const metadata: Metadata = buildPageMetadata({
+  title: "About & Sources for This AI Guide",
   description:
-    "About AI Explained: what this interactive guide covers, how the demos work and the sources behind every figure.",
-};
+    "Learn what AI Explained covers, how the browser-based interactive demos work without an account, and inspect every public source cited across the guide.",
+  path: "/about",
+});
 
 const referencedSources = [
   {
@@ -31,6 +34,7 @@ const referencedSources = [
 export default function AboutPage() {
   return (
     <div>
+      <BreadcrumbJsonLd name="About" path="/about" />
       <PageHeroBand
         eyebrow="About AI Explained"
         title="About"

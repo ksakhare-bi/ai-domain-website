@@ -1,14 +1,14 @@
-import { ArrowRight, Compass, Layers, ShieldCheck } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { AskAIHome } from "@/components/AskAIHome";
-import { EditorialVisual } from "@/components/EditorialVisual";
 import { JourneyAccordion } from "@/components/JourneyAccordion";
 import { SparkleIcon } from "@/components/LogoMark";
 import { SarvamBannerThumb } from "@/components/SarvamBannerArt";
 import statsData from "@/content/stats.json";
 import { getDictionary } from "@/lib/i18n";
+import { buildPageMetadata } from "@/lib/site";
 
 const dict = getDictionary();
 const pageCards = dict.routes.filter((route) => route.href !== "/");
@@ -47,30 +47,31 @@ const CARD_VISUALS: Record<
   },
 };
 
-const PASTEL_BANNERS = [
+const PATH_BANNERS = [
   {
-    bg: "bg-[linear-gradient(135deg,#dfe7ff_0%,#eef1ff_55%,#f6f8ff_100%)] dark:bg-[linear-gradient(135deg,#1d2647_0%,#171e36_100%)]",
-    iconColor: "text-[#3333cc] dark:text-[#99a8ff]",
-    Icon: Compass,
+    src: "/images/paths/beginner.jpg",
+    alt: "Frosted-glass stepping stones leading to a glowing lightbulb beside a check-and-question balance card",
+    bg: "bg-[#151c36]",
   },
   {
-    bg: "bg-[linear-gradient(135deg,#fde3d3_0%,#fff0e6_55%,#fff8f3_100%)] dark:bg-[linear-gradient(135deg,#33221a_0%,#241914_100%)]",
-    iconColor: "text-[#b84a1b] dark:text-[#f6a47e]",
-    Icon: Layers,
+    src: "/images/paths/student.jpg",
+    alt: "Open frosted-glass book sending glowing token blocks along an arc into a crystal prism",
+    bg: "bg-[#241914]",
   },
   {
-    bg: "bg-[linear-gradient(135deg,#dcefd1_0%,#edf7e7_55%,#f6fbf3_100%)] dark:bg-[linear-gradient(135deg,#1d2e19_0%,#152113_100%)]",
-    iconColor: "text-[#4c7a22] dark:text-[#a6d97e]",
-    Icon: ShieldCheck,
+    src: "/images/paths/business-owner.jpg",
+    alt: "Rising frosted-glass bar chart paired with a checkmark shield disc on a plinth",
+    bg: "bg-[#142113]",
   },
 ];
 
-export const metadata: Metadata = {
-  title: {
-    absolute: `${dict.siteName}: ${dict.tagline}`,
-  },
-  description: dict.promise,
-};
+export const metadata: Metadata = buildPageMetadata({
+  title: dict.siteName,
+  absoluteTitle: "AI Explained: Beginner's Guide to How AI Works",
+  description:
+    "Learn how AI works in 10 minutes with plain-language guides and browser demos covering tokens, training, capabilities, business value, and AI safety.",
+  path: "/",
+});
 
 export default function HomePage() {
   return (
@@ -153,21 +154,21 @@ export default function HomePage() {
 
           <div className="grid gap-6 md:grid-cols-3">
             {dict.userJourneys.map((journey, idx) => {
-              const banner = PASTEL_BANNERS[idx] ?? PASTEL_BANNERS[0];
-              const Icon = banner.Icon;
+              const banner = PATH_BANNERS[idx] ?? PATH_BANNERS[0];
               return (
                 <div
                   key={journey.visitor}
                   className="sarvam-card flex flex-col overflow-hidden"
                 >
                   <div
-                    className={`relative flex h-36 items-center justify-center overflow-hidden ${banner.bg}`}
+                    className={`relative aspect-[16/9] w-full overflow-hidden border-b border-[var(--border-subtle)] ${banner.bg}`}
                   >
-                    <div aria-hidden="true" className="grain-overlay absolute inset-0" />
-                    <Icon
-                      className={`relative h-10 w-10 ${banner.iconColor}`}
-                      strokeWidth={1.4}
-                      aria-hidden="true"
+                    <Image
+                      src={banner.src}
+                      alt={banner.alt}
+                      fill
+                      sizes="(max-width: 768px) 100vw, 360px"
+                      className="object-cover"
                     />
                   </div>
                   <div className="flex flex-1 flex-col justify-between gap-5 p-6">

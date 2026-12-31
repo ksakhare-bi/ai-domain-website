@@ -1,18 +1,23 @@
 import { ArrowUpRight } from "lucide-react";
 import type { Metadata } from "next";
+import { BreadcrumbJsonLd } from "@/components/JsonLd";
 import { PageHeroBand } from "@/components/PageHeroBand";
 import { SarvamBannerArt } from "@/components/SarvamBannerArt";
 import trendsData from "@/content/trends.json";
+import { buildPageMetadata } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "Trends",
+export const metadata: Metadata = buildPageMetadata({
+  title: "AI Trends (December 2026): Five Key Shifts",
   description:
-    "What is happening in AI right now? Dated list of five trends as of December 2026 with sources.",
-};
+    "Catch up on five current AI trends as of December 2026: AI agents, frequent model releases, smaller cheaper models, open-weight AI, and multimodal systems.",
+  path: "/trends",
+  type: "article",
+});
 
 export default function TrendsPage() {
   return (
     <div>
+      <BreadcrumbJsonLd name="Trends" path="/trends" />
       <PageHeroBand
         eyebrow={`Snapshot · ${trendsData.asOf}`}
         title="Trends"

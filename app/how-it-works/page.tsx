@@ -2,20 +2,24 @@ import type { Metadata } from "next";
 import { EditorialVisual } from "@/components/EditorialVisual";
 import { NestedAIDiagram } from "@/components/HowItWorksIllustrations";
 import { HowItWorksStudio } from "@/components/HowItWorksStudio";
+import { BreadcrumbJsonLd } from "@/components/JsonLd";
 import { PageHeroBand } from "@/components/PageHeroBand";
 import { getDictionary } from "@/lib/i18n";
+import { buildPageMetadata } from "@/lib/site";
 
 const dict = getDictionary();
 
-export const metadata: Metadata = {
-  title: "How it works",
+export const metadata: Metadata = buildPageMetadata({
+  title: "How AI Works: Tokens, Training & Prediction",
   description:
-    "What happens when I ask AI something? Step through Data, Training, Tokens, Prediction and Checking beside live interactive demos.",
-};
+    "See what happens when you ask AI a question. Try interactive demos for data, training, tokens, next-word prediction, and fact-checking right in your browser.",
+  path: "/how-it-works",
+});
 
 export default function HowItWorksPage() {
   return (
     <div>
+      <BreadcrumbJsonLd name="How it works" path="/how-it-works" />
       <PageHeroBand
         eyebrow="Interactive guide"
         title="How it works"

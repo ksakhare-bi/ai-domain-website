@@ -2,22 +2,26 @@ import { ArrowUpRight } from "lucide-react";
 import type { Metadata } from "next";
 import { BusinessCharts } from "@/components/BusinessCharts";
 import { BusinessLayersStack } from "@/components/BusinessLayersStack";
+import { BreadcrumbJsonLd } from "@/components/JsonLd";
 import { SparkleIcon } from "@/components/LogoMark";
 import { PageHeroBand } from "@/components/PageHeroBand";
 import { SarvamBannerArt } from "@/components/SarvamBannerArt";
 import statsData from "@/content/stats.json";
+import { buildPageMetadata } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "Business of AI",
+export const metadata: Metadata = buildPageMetadata({
+  title: "Business of AI: Layers, Investment & Adoption",
   description:
-    "Who builds AI, who pays and where is the value? Tap through the five stacked industry layers and review key figures from Stanford’s AI Index 2026.",
-};
+    "Understand who builds AI, who pays, and where value sits across five industry layers, backed by adoption and investment data from Stanford's AI Index 2026.",
+  path: "/business",
+});
 
 export default function BusinessPage() {
   const { corporateInvestment, agentsAtFullScale, lesson } = statsData.business;
 
   return (
     <div>
+      <BreadcrumbJsonLd name="Business of AI" path="/business" />
       <PageHeroBand
         eyebrow="Industry & value"
         title="Business of AI"
